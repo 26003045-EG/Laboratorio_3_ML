@@ -1,0 +1,14 @@
+.env
+.deps/
+.venv/
+__pycache__/
+.pytest_cache/
+mlruns/
+*.db
+datos/
+ejemplos/mensajes_dev.jsonl
+Laboratorio_3_PD_26.pdf
+politicas.md
+catalogo_problemas.md
+.depsdatos/
+.depspruebas/

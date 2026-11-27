@@ -1,0 +1,44 @@
+{
+  "datos_sha256": {
+    "mensajes_dev.jsonl": "0726c2d4a8391b436f3a3dd4993484548f7d764ec42cd23569090ead8920a45f",
+    "casos_propios.jsonl": "7d1ff96e7d075d1f20725ce3f2447b8e05108c4abf59b5f4c6a85116c40d65c2"
+  },
+  "resultados": [
+    {
+      "modelo": "nvidia/nemotron-3.5-super-vl:free",
+      "run_id": "38d6e942b09144a6a422f4490f93b4a4",
+      "pedido_exacto": 0.6,
+      "errores": 0,
+      "latencia_mediana_s": 15.414225200074725,
+      "latencia_p95_s": 34.2741428799578,
+      "casos_con_costo": 15,
+      "costo_promedio_usd": 0,
+      "costo_observado_usd": 0,
+      "exactitud_estado": 0.6666666666666666,
+      "exactitud_lineas": 0.6,
+      "exactitud_total": 0.6,
+      "exactitud_fecha_entrega": 0.8666666666666667,
+      "exactitud_sustituciones": 1,
+      "exactitud_pendientes": 0.6666666666666666,
+      "exactitud_motivos_revision": 0.6
+    },
+    {
+      "modelo": "particle-ai/particle-1:free",
+      "run_id": "37a6cc0a9def453ab8f03d0d4f5eeb72",
+      "pedido_exacto": 0.7333333333333333,
+      "errores": 0,
+      "latencia_mediana_s": 6.770426300005056,
+      "latencia_p95_s": 17.451845790015067,
+      "casos_con_costo": 15,
+      "costo_promedio_usd": 0,
+      "costo_observado_usd": 0,
+      "exactitud_estado": 0.9333333333333333,
+      "exactitud_lineas": 0.9333333333333333,
+      "exactitud_total": 0.9333333333333333,
+      "exactitud_fecha_entrega": 1,
+      "exactitud_sustituciones": 1,
+      "exactitud_pendientes": 0.7333333333333333,
+      "exactitud_motivos_revision": 0.8666666666666667
+    }
+  ]
+}
